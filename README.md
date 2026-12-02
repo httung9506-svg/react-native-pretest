@@ -31,4 +31,4 @@ Huỳnh Thanh Tùng
 Kết quả lưu
 
 7.2. Kết quả xóa nội dung
-Kết quả xóa# react-native-pretest
+Kết quả xóa
